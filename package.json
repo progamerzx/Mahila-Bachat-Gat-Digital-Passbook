@@ -1,0 +1,12 @@
+{
+  "name": "bachat-gat-passbook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-first bilingual (Marathi & English) digital passbook for Mahila Bachat Gats",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test"
+  }
+}
