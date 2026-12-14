@@ -10,12 +10,12 @@ import { setMeta } from '../db/dexie.js';
 export default function LoginPage({ onAuthenticated }) {
   const { t, toggleLanguage } = useI18n();
   const [mode, setMode] = useState('login'); // 'login' | 'register'
-  const [phone, setPhone] = useState('9876543210');
-  const [pin, setPin] = useState('1234');
+  const [phone, setPhone] = useState('');
+  const [pin, setPin] = useState('');
   const [groupName, setGroupName] = useState('');
   const [village, setVillage] = useState('');
-  const [monthlySavingAmount, setMonthlySavingAmount] = useState('500');
-  const [defaultInterestRate, setDefaultInterestRate] = useState('2');
+  const [monthlySavingAmount, setMonthlySavingAmount] = useState('');
+  const [defaultInterestRate, setDefaultInterestRate] = useState('');
   const [adhyakshaName, setAdhyakshaName] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
@@ -123,9 +123,8 @@ export default function LoginPage({ onAuthenticated }) {
               setMode('login');
               setError('');
             }}
-            className={`py-2.5 rounded-lg text-sm font-bold transition-all duration-200 ${
-              mode === 'login' ? 'bg-[#CCFBF1] text-[#0F766E] shadow-2xs' : 'text-[#64748B]'
-            }`}
+            className={`py-2.5 rounded-lg text-sm font-bold transition-all duration-200 ${mode === 'login' ? 'bg-[#CCFBF1] text-[#0F766E] shadow-2xs' : 'text-[#64748B]'
+              }`}
           >
             {t('auth.loginTab')}
           </button>
@@ -135,9 +134,8 @@ export default function LoginPage({ onAuthenticated }) {
               setMode('register');
               setError('');
             }}
-            className={`py-2.5 rounded-lg text-sm font-bold transition-all duration-200 ${
-              mode === 'register' ? 'bg-[#CCFBF1] text-[#0F766E] shadow-2xs' : 'text-[#64748B]'
-            }`}
+            className={`py-2.5 rounded-lg text-sm font-bold transition-all duration-200 ${mode === 'register' ? 'bg-[#CCFBF1] text-[#0F766E] shadow-2xs' : 'text-[#64748B]'
+              }`}
           >
             {t('auth.registerTab')}
           </button>
